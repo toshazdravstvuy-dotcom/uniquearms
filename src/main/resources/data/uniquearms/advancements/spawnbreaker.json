@@ -1,0 +1,17 @@
+{
+  "display": {
+    "icon": { "item": "minecraft:spawner" },
+    "title": { "translate": "advancements.uniquearms.spawnbreaker.title" },
+    "description": { "translate": "advancements.uniquearms.spawnbreaker.description" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:adventure/root",
+  "criteria": {
+    "destroy_100_spawners": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "destroy_100_spawners" ] ],
+  "rewards": { "loot": [ "uniquearms:advancements/spawnbreaker_reward" ] }
+}
